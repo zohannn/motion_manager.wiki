@@ -1,0 +1,1 @@
+Here you find the required and the optional dependencies of the Motion Manager package.
