@@ -1,0 +1,1 @@
+Guidelines for the correct usage of the application
