@@ -6,7 +6,7 @@ Firstly, the full version of [ROS indigo](http://wiki.ros.org/indigo) and the [s
 
 ### ROS packages
 
--REP common ROS package](https://github.com/zohannn/vrep_common)
+* [V-REP common ROS package](https://github.com/zohannn/vrep_common)
 
 * [Open/Close ROS service for Barrett Hand](https://github.com/zohannn/open_close_BH)
 * [ARoS moveit planner](https://github.com/zohannn/aros_moveit_planner)
