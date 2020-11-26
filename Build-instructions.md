@@ -2,11 +2,11 @@
 The following instructions have been tested on the operative system Linux Mint 17 Qiana 64 bit, but they should be compatible with more recent distributions of Linux Mint and Ubuntu. The motion manager was originally built and tested with [ROS indigo](http://wiki.ros.org/indigo) and the [simulator V-REP](https://www.coppeliarobotics.com/) EDU version 3.4.0.
 
 ## Dependencies
-Firstly, the full version of [ROS indigo](http://wiki.ros.org/indigo) and the [simulator V-REP](https://www.coppeliarobotics.com/) need to be installed and tested. Then, the following ROS packages and external libraries need to be installed because the Motion manager is dependant on them. 
+Firstly, the full version of [ROS indigo](http://wiki.ros.org/indigo) and the [simulator V-REP](https://www.coppeliarobotics.com/) need to be installed and tested. Then, the following ROS packages and external libraries need to be installed and the simulated scenarios need to be downloaded because the Motion manager is dependant on them. 
 
 ### ROS packages
 
-### External libraries
+### Libraries
 Essential dependencies that are probably already installed in your OS distribution
 * [Boost libraries](https://www.boost.org/) 
 * [OpenGL](https://www.opengl.org/) and [GLUT](https://www.opengl.org/resources/libraries/glut/)
@@ -21,6 +21,9 @@ The following libraries are expected to be installed in the `/home/$ENV{USER}` f
 * [Persistence1D](https://github.com/zohannn/Persistence1D)
 * [LowPassFilter](https://github.com/zohannn/LowPassFilter)
 
+### Scenarios
+The following simulated scenarios with the robot **ARoS** are expected to the downloaded in the `/home/$ENV{USER}` folder, but they can be put elsewhere as long as the variable `PATH_SCENARIOS` is properly set in the [CMakeLists.txt](https://github.com/zohannn/motion_manager/blob/master/CMakeLists.txt) file of the Motion manager.
+* [scenarios](https://github.com/zohannn/scenarios)
 ## Build options
 
 Here you find the required and the optional dependencies of the Motion Manager package.
