@@ -78,4 +78,4 @@ Similarly, the the ***Run settings*** of the Qt Creator project should be config
 * Working Directory: `/home/${USER}/catkin_ws/devel/lib/motion_manager`
 
 ## Communication with the humanoid robot ARoS
-[**ARoS**](https://github.com/zohannn/aros_description)
+The communication between the Motion manager and the robot [**ARoS**](https://github.com/zohannn/aros_description) is made possible through the [ARoS-ROS interface](https://github.com/zohannn/ARoS_ROS_interface), which typically runs on another (Windows XP) PC that is physically connected with the robot.
