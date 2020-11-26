@@ -68,5 +68,10 @@ MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;applicat
 Categories=Qt;Development;IDE;
 InitialPreference=9
 ``` 
+Assuming that the Motion manager package is downloaded into the `/home/${USER}/catkin_ws/src` folder, the Build configuration of the Qt Creator project should be set with a Build directory: `/home/${USER}/catkin_ws/build/motion_manager` and with the following ***Custom Process Step***.
+* Command: `catkin_make`
+* Arguments: `--pkg motion_manager --directory /home/${USER}/catkin_ws  --build /home/${USER}/catkin_ws/build --cmake-args -DCMAKE_BUILD_TYPE=Debug`
+* Working directory: `/home/${USER}/catkin_ws/src`
+
 ## Communication with the humanoid robot ARoS
 [**ARoS**](https://github.com/zohannn/aros_description)
