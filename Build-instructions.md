@@ -6,11 +6,18 @@ Firstly, the full version of [ROS indigo](http://wiki.ros.org/indigo) and the [s
 
 ### ROS packages
 
+-REP common ROS package](https://github.com/zohannn/vrep_common)
+
+* [Open/Close ROS service for Barrett Hand](https://github.com/zohannn/open_close_BH)
+* [ARoS moveit planner](https://github.com/zohannn/aros_moveit_planner)
+
 ### Libraries
-Essential dependencies that are probably already installed in your OS distribution
+Essential dependencies. Check if they have been already installed in your OS distribution
 * [Boost libraries](https://www.boost.org/) 
+* [Doxygen](https://www.doxygen.nl/index.html)
 * [OpenGL](https://www.opengl.org/) and [GLUT](https://www.opengl.org/resources/libraries/glut/)
 * [Qt4 library](https://doc.qt.io/archives/qt-4.8/index.html)
+* [MoveIt! libraries](https://moveit.ros.org/)
 
 The following libraries are expected to be installed in the `/home/$ENV{USER}` folder, but can be installed elsewhere and their installation path need to be properly set in the [CMakeLists.txt](https://github.com/zohannn/motion_manager/blob/master/CMakeLists.txt) file of the Motion manager.
 * [The Human-like Upper-limb Motion Planner (HUMP)](https://github.com/zohannn/HUMP)
