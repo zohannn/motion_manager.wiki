@@ -39,8 +39,17 @@ The following packages also need to be downloaded into the catkin workspace and 
 The following simulated scenarios with the robot **ARoS** are expected to the downloaded in the `/home/$ENV{USER}` folder, but they can be put elsewhere as long as the variable `PATH_SCENARIOS` is properly set in the [CMakeLists.txt](https://github.com/zohannn/motion_manager/blob/master/CMakeLists.txt) file of the Motion manager.
 * [Scenarios](https://github.com/zohannn/scenarios)
 ## Build options
+The Motion manager package can be built with different values of the following options (see the [CMakeLists.txt](https://github.com/zohannn/motion_manager/blob/master/CMakeLists.txt) file). 
+* MOVEIT={0,1}, with 0 = do not use the aros moveit planner, 1 = use the aros moveit planner
+* HAND={0,1}, with 0 = human hand (only simulation), 1 = robotic Barrett Hand
+* OPEN_CLOSE_HAND={0,1}, with 0 = do not use the open/close Barrett Hand function, 1 = use the open/close Barrett Hand function
+* TEST={0,1}, with 0 = do not build the tests, 1 = build the tests
+* DOC={0,1}, with 0 = do not build the documentation, 1 = build the documentation
 
-Here you find the required and the optional dependencies of the Motion Manager package.
+If, for example your catkin workspace is located into the `/home/${USER}/catkin_ws` folder, then the following command only compiles the Motion manager in Debug mode.
+```Bash
+catkin_make --pkg motion_manager --directory /home/${USER}/catkin_ws  --build /home/${USER}/catkin_ws/build --cmake-args -DCMAKE_BUILD_TYPE=Debug
+```
 
 ## Code editing
 editor 
