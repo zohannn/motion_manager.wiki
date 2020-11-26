@@ -1,4 +1,4 @@
-# Build instructions
+# Setup and build instructions
 The following instructions have been tested on the operative system Linux Mint 17 Qiana 64 bit, but they should be compatible with more recent distributions of Linux Mint and Ubuntu. The motion manager was originally built and tested with [ROS indigo](http://wiki.ros.org/indigo) and the [simulator V-REP](https://www.coppeliarobotics.com/) EDU version 3.4.0.
 
 ## Dependencies
