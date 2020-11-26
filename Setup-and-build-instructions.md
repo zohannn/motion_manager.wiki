@@ -52,6 +52,21 @@ catkin_make --pkg motion_manager --directory /home/${USER}/catkin_ws  --build /h
 ```
 
 ## Code editing
-editor 
+The editor [Qt Creator](https://www.qt.io/product/development-tools) is highly recommended. 
+Assuming that the editor is installed in the `/home/${USER}/Qt` folder, then a launcher `qtCreator.desktop` should be created with the following content.  
+```Bash
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Exec=bash -i -c "/home/${USER}/Qt/Tools/QtCreator/bin/qtcreator" %F
+Icon=QtProject-qtcreator
+Comment=Qt Creator (Launcher for ROS) 
+Type=Application
+Terminal=false
+Name=Qt Creator
+GenericName=Integrated Development Environment
+MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;application/vnd.nokia.qt.qmakeprofile;application/vnd.nokia.xml.qt.resource;
+Categories=Qt;Development;IDE;
+InitialPreference=9
+``` 
 ## Communication with the humanoid robot ARoS
 [**ARoS**](https://github.com/zohannn/aros_description)
